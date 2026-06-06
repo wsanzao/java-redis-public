@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mv src/main/java/com/redis/* src/main/java/com/stadium/)",
+      "Bash(mv src/test/java/com/redis/* src/test/java/com/stadium/)",
+      "Bash(curl.exe *)"
+    ]
+  }
+}
